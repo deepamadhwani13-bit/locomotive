@@ -1,0 +1,6 @@
+SpeechRecognition
+PyAudio
+pyttsx3
+google-generativeai
+requests
+protobuf==3.20.3

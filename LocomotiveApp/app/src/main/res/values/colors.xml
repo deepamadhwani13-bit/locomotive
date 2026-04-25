@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorBackground">#F5F5DC</color>
+    <color name="colorCard">#FFF8E7</color>
+    <color name="colorTextDark">#000000</color>
+    <color name="colorTextGray">#374151</color>
+    
+    <color name="btnVoice">#22C55E</color>
+    <color name="btnFace">#3B82F6</color>
+    <color name="btnText">#A855F7</color>
+    <color name="btnSmart">#F59E0B</color>
+    <color name="btnExit">#EF4444</color>
+</resources>

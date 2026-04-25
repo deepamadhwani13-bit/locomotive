@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Locomotive Login"
+        android:textColor="@color/colorTextDark"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_card"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvLoginStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose authentication method:"
+            android:textAlignment="center"
+            android:textColor="@color/colorTextGray"
+            android:textSize="18sp"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnVoiceLogin"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:backgroundTint="@color/btnVoice"
+            android:text="VOICE LOGIN"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_button"
+            android:elevation="4dp"/>
+
+        <EditText
+            android:id="@+id/etTextLogin"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="Or type passcode..."
+            android:textColor="@color/colorTextDark"
+            android:textColorHint="@color/colorTextGray"
+            android:textSize="18sp"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnTextLogin"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:backgroundTint="@color/btnText"
+            android:text="TEXT LOGIN"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_button"
+            android:elevation="4dp"/>
+
+        <Button
+            android:id="@+id/btnFaceLogin"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:backgroundTint="@color/btnFace"
+            android:text="FACE LOGIN"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:background="@drawable/bg_button"
+            android:elevation="4dp"/>
+
+    </LinearLayout>
+</LinearLayout>

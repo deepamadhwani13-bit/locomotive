@@ -1,0 +1,9 @@
+opencv-python
+mediapipe==0.10.14
+SpeechRecognition
+PyAudio
+pyautogui
+pyttsx3
+protobuf==3.20.3
+g4f
+curl_cffi
